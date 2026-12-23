@@ -7,7 +7,7 @@
 
 本项目使用GNU AGPL3.0协议开源
 
-#注意！
+# 注意！
 
 本插件仅在Github中进行托管，仓库地址 https://github.com/Linear1024/LinearBot/ ，请勿在其他任何地方进行下载
 
